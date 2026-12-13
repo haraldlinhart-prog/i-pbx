@@ -2,8 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.i-pbx.eu/blog</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.i-pbx.eu/blog/von-isdn-auf-voip-umstellen-schritt-fur-schritt-vom-bestandsanschluss-</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.i-pbx.eu/blog/ki-telefonassistent-vergleich-voicebot-telefonanlage-mit-ki-oder-anruf</loc>
